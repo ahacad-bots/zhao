@@ -1,0 +1,225 @@
+[
+  {
+    "topic": 0,
+    "size": 315,
+    "top_terms": [
+      "workers",
+      "american workers",
+      "american",
+      "labor",
+      "1b",
+      "foreign",
+      "program",
+      "support",
+      "qualified",
+      "foreign labor",
+      "1b program",
+      "foreign workers"
+    ],
+    "stance_mix": {
+      "support": 266,
+      "neutral/unclear": 42,
+      "oppose": 7
+    },
+    "examples": [
+      "USCIS-2026-0298-0008",
+      "USCIS-2026-0298-0010",
+      "USCIS-2026-0298-0024"
+    ]
+  },
+  {
+    "topic": 1,
+    "size": 659,
+    "top_terms": [
+      "work",
+      "people",
+      "citizens",
+      "country",
+      "job",
+      "h1",
+      "visas",
+      "visa",
+      "years",
+      "don",
+      "american citizens",
+      "like"
+    ],
+    "stance_mix": {
+      "support": 563,
+      "neutral/unclear": 95,
+      "oppose": 1
+    },
+    "examples": [
+      "USCIS-2026-0298-0007",
+      "USCIS-2026-0298-0011",
+      "USCIS-2026-0298-0017"
+    ]
+  },
+  {
+    "topic": 2,
+    "size": 61,
+    "top_terms": [
+      "stronger audits",
+      "better enforcement",
+      "audits better",
+      "real documentation",
+      "documentation applicants",
+      "documentation",
+      "hiring 1b",
+      "americans hiring",
+      "enforcement real",
+      "audits",
+      "recruit americans",
+      "applicants accountability"
+    ],
+    "stance_mix": {
+      "support": 59,
+      "neutral/unclear": 2
+    },
+    "examples": [
+      "USCIS-2026-0298-0086",
+      "USCIS-2026-0298-0107",
+      "USCIS-2026-0298-0126"
+    ]
+  },
+  {
+    "topic": 3,
+    "size": 280,
+    "top_terms": [
+      "united",
+      "united states",
+      "states",
+      "international",
+      "talent",
+      "skilled",
+      "1b",
+      "employers",
+      "students",
+      "highly",
+      "additional",
+      "proposed"
+    ],
+    "stance_mix": {
+      "oppose": 208,
+      "neutral/unclear": 70,
+      "support": 2
+    },
+    "examples": [
+      "USCIS-2026-0298-0005",
+      "USCIS-2026-0298-0006",
+      "USCIS-2026-0298-0009"
+    ]
+  },
+  {
+    "topic": 4,
+    "size": 243,
+    "top_terms": [
+      "dhs",
+      "cap",
+      "costs",
+      "rule",
+      "petitions",
+      "subject",
+      "cap subject",
+      "1b",
+      "265",
+      "103 265",
+      "103",
+      "proposed"
+    ],
+    "stance_mix": {
+      "oppose": 107,
+      "neutral/unclear": 100,
+      "support": 36
+    },
+    "examples": [
+      "USCIS-2026-0298-0022",
+      "USCIS-2026-0298-0023",
+      "USCIS-2026-0298-0031"
+    ]
+  },
+  {
+    "topic": 5,
+    "size": 312,
+    "top_terms": [
+      "americans",
+      "jobs",
+      "american jobs",
+      "american",
+      "jobs americans",
+      "hire americans",
+      "foreigners",
+      "america",
+      "hire",
+      "americans jobs",
+      "thank",
+      "companies"
+    ],
+    "stance_mix": {
+      "support": 296,
+      "oppose": 2,
+      "neutral/unclear": 14
+    },
+    "examples": [
+      "USCIS-2026-0298-0012",
+      "USCIS-2026-0298-0013",
+      "USCIS-2026-0298-0014"
+    ]
+  },
+  {
+    "topic": 6,
+    "size": 235,
+    "top_terms": [
+      "000",
+      "fee",
+      "000 000",
+      "higher",
+      "make",
+      "fee higher",
+      "increase fee",
+      "start",
+      "increase",
+      "100",
+      "million",
+      "good start"
+    ],
+    "stance_mix": {
+      "support": 179,
+      "neutral/unclear": 54,
+      "oppose": 2
+    },
+    "examples": [
+      "USCIS-2026-0298-0030",
+      "USCIS-2026-0298-0032",
+      "USCIS-2026-0298-0034"
+    ]
+  },
+  {
+    "topic": 7,
+    "size": 323,
+    "top_terms": [
+      "h1b",
+      "end",
+      "h1b visa",
+      "program",
+      "h1b visas",
+      "visa",
+      "visas",
+      "h1b program",
+      "entirely",
+      "end h1b",
+      "end program",
+      "fraud"
+    ],
+    "stance_mix": {
+      "support": 304,
+      "oppose": 3,
+      "neutral/unclear": 16
+    },
+    "examples": [
+      "USCIS-2026-0298-0018",
+      "USCIS-2026-0298-0021",
+      "USCIS-2026-0298-0029"
+    ]
+  }
+]

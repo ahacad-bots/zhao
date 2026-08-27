@@ -1,0 +1,179 @@
+{
+  "n_comments": 2430,
+  "stance_counts": {
+    "oppose": 330,
+    "support": 1705,
+    "neutral/unclear": 393,
+    "unanalyzable": 2
+  },
+  "stance_pct": {
+    "oppose": 13.6,
+    "support": 70.2,
+    "neutral/unclear": 16.2,
+    "unanalyzable": 0.1
+  },
+  "rule_seed_counts": {
+    "oppose": 278,
+    "neutral/unclear": 1957,
+    "support": 193,
+    "unanalyzable": 2
+  },
+  "stance_source_counts": {
+    "rule": 471,
+    "model": 1564,
+    "neutral/unclear": 393,
+    "unanalyzable": 2
+  },
+  "seed_cv_accuracy": 0.951,
+  "model_confidence_threshold": 0.65,
+  "manual_audit": {
+    "sample_size": 40,
+    "agreed": 40,
+    "seed": 42,
+    "band_audited": ">=0.65",
+    "date": "2026-08-27"
+  },
+  "exact_dup_groups": 49,
+  "exact_dup_comments": 106,
+  "near_dup_groups": 53,
+  "near_dup_comments": 127,
+  "largest_near_dup_groups": [
+    {
+      "group": "G001",
+      "size": 10,
+      "stance": "neutral/unclear",
+      "sample_id": "USCIS-2026-0298-0426",
+      "snippet": "DHS Docket No. USCIS-2026-0298\n\nRIN 1615-AD20\n\nNotice of Proposed Rulemaking: Fee for Certain H-1B Petitions\nI am submitting this comment in response to the Dep"
+    },
+    {
+      "group": "G002",
+      "size": 5,
+      "stance": "neutral/unclear",
+      "sample_id": "USCIS-2026-0298-0073",
+      "snippet": "See attached file(s)"
+    },
+    {
+      "group": "G003",
+      "size": 5,
+      "stance": "support",
+      "sample_id": "USCIS-2026-0298-1098",
+      "snippet": "I believe employers should have to seriously recruit Americans before hiring H-1B workers. I want stronger audits, better enforcement, real documentation of U.S"
+    },
+    {
+      "group": "G004",
+      "size": 4,
+      "stance": "support",
+      "sample_id": "USCIS-2026-0298-0097",
+      "snippet": "I strongly support the Department of Homeland Security\u2019s proposed rule establishing a $103,265 fee for all H-1B cap-subject petitions. This measure is a necessa"
+    },
+    {
+      "group": "G005",
+      "size": 3,
+      "stance": "support",
+      "sample_id": "USCIS-2026-0298-0217",
+      "snippet": "I am a retired Software Developer laid off in 2020. Foreigners with Visas/Green Cards and Offshoring has destroyed the IT industry for Americans.  Good paying j"
+    },
+    {
+      "group": "G006",
+      "size": 3,
+      "stance": "support",
+      "sample_id": "USCIS-2026-0298-0419",
+      "snippet": "WE NEED HIGHER FEES, or COMPLETELY ELIMINATE THE PROGRAM. WE ALSO NEED MORE VETTING, NO MORE FAKE DEGREES STEALING AMERICAN JOBS. "
+    },
+    {
+      "group": "G007",
+      "size": 3,
+      "stance": "support",
+      "sample_id": "USCIS-2026-0298-0542",
+      "snippet": "American jobs should be for Americans only. "
+    },
+    {
+      "group": "G008",
+      "size": 3,
+      "stance": "neutral/unclear",
+      "sample_id": "USCIS-2026-0298-1686",
+      "snippet": "Public Comment on DHS Docket No. USCIS-2026-0298\nRIN 1615-AD20\nFee for Certain H-1B Petitions\nFederal Register Document 2026-17324\nI am writing to support the c"
+    },
+    {
+      "group": "G009",
+      "size": 3,
+      "stance": "support",
+      "sample_id": "USCIS-2026-0298-1689",
+      "snippet": "The Department of Homeland Security\u2019s proposal (DHS Docket No. USCIS-2026-0298) to hit H-1B petitions with a $103,265 fee goes way past what federal law allows."
+    },
+    {
+      "group": "G010",
+      "size": 2,
+      "stance": "oppose",
+      "sample_id": "USCIS-2026-0298-0005",
+      "snippet": "I respectfully urge the Department of Homeland Security to reconsider the proposed additional $103,265 fee for H-1B cap-subject petitions.\n\nMany international s"
+    }
+  ],
+  "unique_texts": 2371,
+  "word_len_mean": 146.6,
+  "word_len_median": 83.0,
+  "word_len_p90": 398.3000000000002,
+  "comments_by_date": {
+    "2026-08-25": 566,
+    "2026-08-26": 1864
+  },
+  "vader_mean_by_stance": {
+    "oppose": 0.4899,
+    "support": 0.126,
+    "neutral/unclear": 0.2979,
+    "unanalyzable": 0.0
+  },
+  "dollar_amounts_top": [
+    [
+      "$103,265",
+      818
+    ],
+    [
+      "$100,000",
+      230
+    ],
+    [
+      "$8.8",
+      82
+    ],
+    [
+      "$100",
+      43
+    ],
+    [
+      "$8.78",
+      31
+    ],
+    [
+      "$103",
+      29
+    ],
+    [
+      "$500,000",
+      28
+    ],
+    [
+      "$1",
+      28
+    ],
+    [
+      "$250,000",
+      25
+    ],
+    [
+      "$200,000",
+      22
+    ],
+    [
+      "$1,000,000",
+      20
+    ],
+    [
+      "$103,000",
+      19
+    ]
+  ],
+  "anonymous_count": 2430,
+  "named_orgs_top": [],
+  "with_attachments": 28
+}
