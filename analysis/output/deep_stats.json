@@ -1,0 +1,763 @@
+{
+  "arguments": {
+    "O1 talent flight / competitiveness": {
+      "total_comments": 346,
+      "pct_of_corpus": 14.2,
+      "count_within_own_side": 195,
+      "pct_within_own_side": 59.1,
+      "examples": [
+        "USCIS-2026-0298-0005",
+        "USCIS-2026-0298-0006",
+        "USCIS-2026-0298-0022",
+        "USCIS-2026-0298-0031"
+      ]
+    },
+    "O2 student / graduate hardship": {
+      "total_comments": 304,
+      "pct_of_corpus": 12.5,
+      "count_within_own_side": 153,
+      "pct_within_own_side": 46.4,
+      "examples": [
+        "USCIS-2026-0298-0005",
+        "USCIS-2026-0298-0016",
+        "USCIS-2026-0298-0031",
+        "USCIS-2026-0298-0076"
+      ]
+    },
+    "O3 startup & small-business burden": {
+      "total_comments": 242,
+      "pct_of_corpus": 10.0,
+      "count_within_own_side": 205,
+      "pct_within_own_side": 62.1,
+      "examples": [
+        "USCIS-2026-0298-0005",
+        "USCIS-2026-0298-0006",
+        "USCIS-2026-0298-0022",
+        "USCIS-2026-0298-0031"
+      ]
+    },
+    "O4 procedural / legal defects (APA)": {
+      "total_comments": 114,
+      "pct_of_corpus": 4.7,
+      "count_within_own_side": 81,
+      "pct_within_own_side": 24.5,
+      "examples": [
+        "USCIS-2026-0298-0022",
+        "USCIS-2026-0298-0061",
+        "USCIS-2026-0298-0076",
+        "USCIS-2026-0298-0282"
+      ]
+    },
+    "O5 macro-economic harm": {
+      "total_comments": 292,
+      "pct_of_corpus": 12.0,
+      "count_within_own_side": 165,
+      "pct_within_own_side": 50.0,
+      "examples": [
+        "USCIS-2026-0298-0006",
+        "USCIS-2026-0298-0022",
+        "USCIS-2026-0298-0037",
+        "USCIS-2026-0298-0056"
+      ]
+    },
+    "O6 healthcare / physician shortage": {
+      "total_comments": 77,
+      "pct_of_corpus": 3.2,
+      "count_within_own_side": 35,
+      "pct_within_own_side": 10.6,
+      "examples": [
+        "USCIS-2026-0298-0378",
+        "USCIS-2026-0298-0452",
+        "USCIS-2026-0298-0467",
+        "USCIS-2026-0298-0490"
+      ]
+    },
+    "O7 fee disproportionate to real costs": {
+      "total_comments": 205,
+      "pct_of_corpus": 8.4,
+      "count_within_own_side": 158,
+      "pct_within_own_side": 47.9,
+      "examples": [
+        "USCIS-2026-0298-0006",
+        "USCIS-2026-0298-0022",
+        "USCIS-2026-0298-0031",
+        "USCIS-2026-0298-0037"
+      ]
+    },
+    "S1 wage suppression / cheap labor": {
+      "total_comments": 242,
+      "pct_of_corpus": 10.0,
+      "count_within_own_side": 217,
+      "pct_within_own_side": 12.7,
+      "examples": [
+        "USCIS-2026-0298-0008",
+        "USCIS-2026-0298-0011",
+        "USCIS-2026-0298-0024",
+        "USCIS-2026-0298-0043"
+      ]
+    },
+    "S2 job displacement / replacement": {
+      "total_comments": 316,
+      "pct_of_corpus": 13.0,
+      "count_within_own_side": 259,
+      "pct_within_own_side": 15.2,
+      "examples": [
+        "USCIS-2026-0298-0008",
+        "USCIS-2026-0298-0026",
+        "USCIS-2026-0298-0040",
+        "USCIS-2026-0298-0045"
+      ]
+    },
+    "S3 fraud & program abuse": {
+      "total_comments": 761,
+      "pct_of_corpus": 31.3,
+      "count_within_own_side": 588,
+      "pct_within_own_side": 34.5,
+      "examples": [
+        "USCIS-2026-0298-0007",
+        "USCIS-2026-0298-0008",
+        "USCIS-2026-0298-0011",
+        "USCIS-2026-0298-0013"
+      ]
+    },
+    "S4 hire / protect Americans first": {
+      "total_comments": 336,
+      "pct_of_corpus": 13.8,
+      "count_within_own_side": 300,
+      "pct_within_own_side": 17.6,
+      "examples": [
+        "USCIS-2026-0298-0008",
+        "USCIS-2026-0298-0010",
+        "USCIS-2026-0298-0013",
+        "USCIS-2026-0298-0015"
+      ]
+    },
+    "S5 fee too low \u2014 go further": {
+      "total_comments": 227,
+      "pct_of_corpus": 9.3,
+      "count_within_own_side": 169,
+      "pct_within_own_side": 9.9,
+      "examples": [
+        "USCIS-2026-0298-0028",
+        "USCIS-2026-0298-0040",
+        "USCIS-2026-0298-0077",
+        "USCIS-2026-0298-0108"
+      ]
+    },
+    "S6 demand audits & enforcement": {
+      "total_comments": 106,
+      "pct_of_corpus": 4.4,
+      "count_within_own_side": 95,
+      "pct_within_own_side": 5.6,
+      "examples": [
+        "USCIS-2026-0298-0046",
+        "USCIS-2026-0298-0086",
+        "USCIS-2026-0298-0097",
+        "USCIS-2026-0298-0101"
+      ]
+    },
+    "S7 end H-1B entirely": {
+      "total_comments": 161,
+      "pct_of_corpus": 6.6,
+      "count_within_own_side": 148,
+      "pct_within_own_side": 8.7,
+      "examples": [
+        "USCIS-2026-0298-0021",
+        "USCIS-2026-0298-0029",
+        "USCIS-2026-0298-0066",
+        "USCIS-2026-0298-0068"
+      ]
+    }
+  },
+  "argument_cooccurrence": {
+    "oppose": [
+      {
+        "pair": [
+          "O1 talent flight / competitiveness",
+          "O3 startup & small-business burden"
+        ],
+        "count": 143
+      },
+      {
+        "pair": [
+          "O1 talent flight / competitiveness",
+          "O5 macro-economic harm"
+        ],
+        "count": 133
+      },
+      {
+        "pair": [
+          "O3 startup & small-business burden",
+          "O5 macro-economic harm"
+        ],
+        "count": 127
+      },
+      {
+        "pair": [
+          "O3 startup & small-business burden",
+          "O7 fee disproportionate to real costs"
+        ],
+        "count": 127
+      },
+      {
+        "pair": [
+          "O1 talent flight / competitiveness",
+          "O2 student / graduate hardship"
+        ],
+        "count": 104
+      },
+      {
+        "pair": [
+          "O1 talent flight / competitiveness",
+          "O7 fee disproportionate to real costs"
+        ],
+        "count": 100
+      }
+    ],
+    "support": [
+      {
+        "pair": [
+          "S2 job displacement / replacement",
+          "S3 fraud & program abuse"
+        ],
+        "count": 122
+      },
+      {
+        "pair": [
+          "S3 fraud & program abuse",
+          "S4 hire / protect Americans first"
+        ],
+        "count": 110
+      },
+      {
+        "pair": [
+          "S1 wage suppression / cheap labor",
+          "S3 fraud & program abuse"
+        ],
+        "count": 103
+      },
+      {
+        "pair": [
+          "S2 job displacement / replacement",
+          "S4 hire / protect Americans first"
+        ],
+        "count": 82
+      },
+      {
+        "pair": [
+          "S3 fraud & program abuse",
+          "S7 end H-1B entirely"
+        ],
+        "count": 71
+      },
+      {
+        "pair": [
+          "S1 wage suppression / cheap labor",
+          "S2 job displacement / replacement"
+        ],
+        "count": 68
+      }
+    ]
+  },
+  "args_per_comment": {
+    "oppose": {
+      "0": 17,
+      "1": 44,
+      "2": 69,
+      "3": 69,
+      "4": 69,
+      "5": 46,
+      "6": 15,
+      "7": 1
+    },
+    "support": {
+      "0": 597,
+      "1": 652,
+      "2": 312,
+      "3": 95,
+      "4": 32,
+      "5": 15,
+      "6": 2
+    }
+  },
+  "roles": {
+    "software engineer / developer / IT professional": {
+      "count": 36,
+      "support": 29,
+      "oppose": 2,
+      "neutral": 5,
+      "examples": [
+        "USCIS-2026-0298-0023",
+        "USCIS-2026-0298-0040",
+        "USCIS-2026-0298-0069"
+      ]
+    },
+    "laid-off / unemployed worker": {
+      "count": 15,
+      "support": 14,
+      "oppose": 0,
+      "neutral": 1,
+      "examples": [
+        "USCIS-2026-0298-0072",
+        "USCIS-2026-0298-0101",
+        "USCIS-2026-0298-0178"
+      ]
+    },
+    "international student / F-1 / OPT": {
+      "count": 17,
+      "support": 0,
+      "oppose": 16,
+      "neutral": 1,
+      "examples": [
+        "USCIS-2026-0298-0016",
+        "USCIS-2026-0298-0280",
+        "USCIS-2026-0298-0374"
+      ]
+    },
+    "H-1B holder / visa worker": {
+      "count": 3,
+      "support": 2,
+      "oppose": 1,
+      "neutral": 0,
+      "examples": [
+        "USCIS-2026-0298-1165",
+        "USCIS-2026-0298-1656",
+        "USCIS-2026-0298-2309"
+      ]
+    },
+    "immigrant / naturalized citizen": {
+      "count": 3,
+      "support": 3,
+      "oppose": 0,
+      "neutral": 0,
+      "examples": [
+        "USCIS-2026-0298-1013",
+        "USCIS-2026-0298-1197",
+        "USCIS-2026-0298-1539"
+      ]
+    },
+    "U.S. citizen (stated)": {
+      "count": 57,
+      "support": 46,
+      "oppose": 5,
+      "neutral": 6,
+      "examples": [
+        "USCIS-2026-0298-0028",
+        "USCIS-2026-0298-0088",
+        "USCIS-2026-0298-0104"
+      ]
+    },
+    "veteran": {
+      "count": 6,
+      "support": 5,
+      "oppose": 0,
+      "neutral": 1,
+      "examples": [
+        "USCIS-2026-0298-0216",
+        "USCIS-2026-0298-0235",
+        "USCIS-2026-0298-0253"
+      ]
+    },
+    "manager / executive / recruiter": {
+      "count": 3,
+      "support": 1,
+      "oppose": 1,
+      "neutral": 1,
+      "examples": [
+        "USCIS-2026-0298-0243",
+        "USCIS-2026-0298-0883",
+        "USCIS-2026-0298-0979"
+      ]
+    },
+    "teacher / professor / academic": {
+      "count": 2,
+      "support": 1,
+      "oppose": 0,
+      "neutral": 1,
+      "examples": [
+        "USCIS-2026-0298-0564",
+        "USCIS-2026-0298-2006"
+      ]
+    },
+    "parent (of affected worker/student)": {
+      "count": 4,
+      "support": 4,
+      "oppose": 0,
+      "neutral": 0,
+      "examples": [
+        "USCIS-2026-0298-0101",
+        "USCIS-2026-0298-0274",
+        "USCIS-2026-0298-0507"
+      ]
+    },
+    "employer / business owner": {
+      "count": 0,
+      "support": 0,
+      "oppose": 0,
+      "neutral": 0,
+      "examples": []
+    },
+    "retired": {
+      "count": 1,
+      "support": 1,
+      "oppose": 0,
+      "neutral": 0,
+      "examples": [
+        "USCIS-2026-0298-1187"
+      ]
+    }
+  },
+  "first_person_pct": 69.3,
+  "company_mentions": {
+    "microsoft": {
+      "comments": 28,
+      "support": 24,
+      "oppose": 2
+    },
+    "amazon": {
+      "comments": 24,
+      "support": 21,
+      "oppose": 1
+    },
+    "google": {
+      "comments": 19,
+      "support": 12,
+      "oppose": 2
+    },
+    "infosys": {
+      "comments": 12,
+      "support": 12,
+      "oppose": 0
+    },
+    "cognizant": {
+      "comments": 12,
+      "support": 10,
+      "oppose": 0
+    },
+    "ibm": {
+      "comments": 9,
+      "support": 9,
+      "oppose": 0
+    },
+    "disney": {
+      "comments": 9,
+      "support": 7,
+      "oppose": 0
+    },
+    "apple": {
+      "comments": 8,
+      "support": 6,
+      "oppose": 0
+    },
+    "meta": {
+      "comments": 7,
+      "support": 6,
+      "oppose": 1
+    },
+    "southern california edison": {
+      "comments": 7,
+      "support": 5,
+      "oppose": 0
+    },
+    "tcs": {
+      "comments": 5,
+      "support": 4,
+      "oppose": 0
+    },
+    "tata": {
+      "comments": 5,
+      "support": 5,
+      "oppose": 0
+    },
+    "micron": {
+      "comments": 4,
+      "support": 4,
+      "oppose": 0
+    },
+    "hcl": {
+      "comments": 3,
+      "support": 3,
+      "oppose": 0
+    },
+    "accenture": {
+      "comments": 3,
+      "support": 3,
+      "oppose": 0
+    },
+    "tesla": {
+      "comments": 3,
+      "support": 3,
+      "oppose": 0
+    },
+    "walmart": {
+      "comments": 3,
+      "support": 3,
+      "oppose": 0
+    },
+    "boeing": {
+      "comments": 3,
+      "support": 3,
+      "oppose": 0
+    },
+    "wipro": {
+      "comments": 2,
+      "support": 2,
+      "oppose": 0
+    },
+    "deloitte": {
+      "comments": 2,
+      "support": 2,
+      "oppose": 0
+    },
+    "nvidia": {
+      "comments": 2,
+      "support": 0,
+      "oppose": 1
+    },
+    "intel": {
+      "comments": 2,
+      "support": 2,
+      "oppose": 0
+    },
+    "oracle": {
+      "comments": 2,
+      "support": 2,
+      "oppose": 0
+    },
+    "cisco": {
+      "comments": 2,
+      "support": 2,
+      "oppose": 0
+    },
+    "capgemini": {
+      "comments": 1,
+      "support": 1,
+      "oppose": 0
+    },
+    "facebook": {
+      "comments": 1,
+      "support": 1,
+      "oppose": 0
+    },
+    "at&t": {
+      "comments": 1,
+      "support": 0,
+      "oppose": 0
+    },
+    "verizon": {
+      "comments": 1,
+      "support": 0,
+      "oppose": 0
+    }
+  },
+  "country_mentions": {
+    "india": {
+      "comments": 188,
+      "support": 147,
+      "oppose": 26
+    },
+    "canada": {
+      "comments": 58,
+      "support": 6,
+      "oppose": 47
+    },
+    "china": {
+      "comments": 41,
+      "support": 24,
+      "oppose": 8
+    },
+    "australia": {
+      "comments": 15,
+      "support": 1,
+      "oppose": 13
+    },
+    "uk": {
+      "comments": 15,
+      "support": 2,
+      "oppose": 12
+    },
+    "mexico": {
+      "comments": 7,
+      "support": 5,
+      "oppose": 1
+    },
+    "pakistan": {
+      "comments": 6,
+      "support": 6,
+      "oppose": 0
+    },
+    "germany": {
+      "comments": 6,
+      "support": 3,
+      "oppose": 3
+    },
+    "ireland": {
+      "comments": 1,
+      "support": 0,
+      "oppose": 1
+    }
+  },
+  "india_adjacent": {
+    "indian": {
+      "comments": 119,
+      "support": 112,
+      "oppose": 1
+    },
+    "indians": {
+      "comments": 88,
+      "support": 85,
+      "oppose": 0
+    }
+  },
+  "derogatory_rhetoric": {
+    "comments": 69,
+    "pct_of_corpus": 2.8,
+    "by_stance": {
+      "support": 60,
+      "neutral/unclear": 9
+    },
+    "examples": [
+      "USCIS-2026-0298-0018",
+      "USCIS-2026-0298-0089",
+      "USCIS-2026-0298-0158",
+      "USCIS-2026-0298-0242",
+      "USCIS-2026-0298-0270"
+    ]
+  },
+  "policy_asks": {
+    "raise the fee above $103,265": {
+      "comments": 335,
+      "support": 250,
+      "oppose": 30,
+      "neutral": 55
+    },
+    "abolish H-1B / all work visas": {
+      "comments": 161,
+      "support": 148,
+      "oppose": 5,
+      "neutral": 8
+    },
+    "auction / wage-ranked allocation": {
+      "comments": 10,
+      "support": 8,
+      "oppose": 1,
+      "neutral": 1
+    },
+    "wage floor / minimum salary": {
+      "comments": 49,
+      "support": 23,
+      "oppose": 15,
+      "neutral": 11
+    },
+    "stronger audits & enforcement": {
+      "comments": 106,
+      "support": 95,
+      "oppose": 1,
+      "neutral": 10
+    },
+    "close exemptions (universities/nonprofits/hospitals)": {
+      "comments": 44,
+      "support": 13,
+      "oppose": 19,
+      "neutral": 12
+    },
+    "withdraw the rule entirely": {
+      "comments": 48,
+      "support": 3,
+      "oppose": 45,
+      "neutral": 0
+    },
+    "shorten/extend nothing \u2014 lower the fee": {
+      "comments": 17,
+      "support": 0,
+      "oppose": 17,
+      "neutral": 0
+    },
+    "longer comment period / release data": {
+      "comments": 39,
+      "support": 4,
+      "oppose": 24,
+      "neutral": 11
+    }
+  },
+  "alternative_fee_proposals": [
+    [
+      250000,
+      25
+    ],
+    [
+      500000,
+      24
+    ],
+    [
+      1000000,
+      18
+    ],
+    [
+      300000,
+      12
+    ],
+    [
+      200000,
+      10
+    ],
+    [
+      10000000,
+      2
+    ],
+    [
+      110000,
+      2
+    ],
+    [
+      309795,
+      1
+    ],
+    [
+      350000,
+      1
+    ],
+    [
+      1766000,
+      1
+    ]
+  ],
+  "register_by_stance": {
+    "support": {
+      "n": 1705,
+      "total_words": 196205,
+      "mean_words": 115.1,
+      "caps_word_pct": 1.13,
+      "exclamations_per_1000w": 6.37,
+      "median_fk_grade": 11.4,
+      "legal_citation_comments": 18,
+      "legal_citation_pct": 1.1
+    },
+    "oppose": {
+      "n": 330,
+      "total_words": 112947,
+      "mean_words": 342.3,
+      "caps_word_pct": 0.37,
+      "exclamations_per_1000w": 0.04,
+      "median_fk_grade": 13.5,
+      "legal_citation_comments": 81,
+      "legal_citation_pct": 24.5
+    },
+    "neutral/unclear": {
+      "n": 393,
+      "total_words": 54586,
+      "mean_words": 139.2,
+      "caps_word_pct": 1.39,
+      "exclamations_per_1000w": 6.47,
+      "median_fk_grade": 13.4,
+      "legal_citation_comments": 40,
+      "legal_citation_pct": 10.2
+    }
+  },
+  "effort_share_pct_of_all_words": {
+    "support": 53.9,
+    "oppose": 31.1,
+    "neutral/unclear": 15.0
+  },
+  "support_oppose_silhouette": 0.121
+}

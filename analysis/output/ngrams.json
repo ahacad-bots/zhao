@@ -1,0 +1,926 @@
+{
+  "oppose": {
+    "unigrams": [
+      [
+        "fee",
+        1668
+      ],
+      [
+        "dhs",
+        981
+      ],
+      [
+        "employers",
+        806
+      ],
+      [
+        "proposed",
+        601
+      ],
+      [
+        "american",
+        541
+      ],
+      [
+        "states",
+        524
+      ],
+      [
+        "workers",
+        523
+      ],
+      [
+        "cap",
+        506
+      ],
+      [
+        "united",
+        506
+      ],
+      [
+        "costs",
+        492
+      ],
+      [
+        "cost",
+        490
+      ],
+      [
+        "small",
+        478
+      ],
+      [
+        "petitions",
+        466
+      ],
+      [
+        "immigration",
+        457
+      ],
+      [
+        "rule",
+        413
+      ],
+      [
+        "subject",
+        411
+      ],
+      [
+        "talent",
+        368
+      ],
+      [
+        "international",
+        362
+      ],
+      [
+        "additional",
+        338
+      ],
+      [
+        "employer",
+        322
+      ],
+      [
+        "skilled",
+        303
+      ],
+      [
+        "proposal",
+        300
+      ],
+      [
+        "revenue",
+        298
+      ],
+      [
+        "petition",
+        293
+      ],
+      [
+        "fees",
+        288
+      ]
+    ],
+    "bigrams": [
+      [
+        "united states",
+        490
+      ],
+      [
+        "cap subject",
+        390
+      ],
+      [
+        "proposed fee",
+        309
+      ],
+      [
+        "subject petitions",
+        249
+      ],
+      [
+        "fee cap",
+        187
+      ],
+      [
+        "dhs withdraw",
+        184
+      ],
+      [
+        "additional fee",
+        173
+      ],
+      [
+        "highly skilled",
+        161
+      ],
+      [
+        "small businesses",
+        159
+      ],
+      [
+        "international students",
+        150
+      ],
+      [
+        "urge dhs",
+        146
+      ],
+      [
+        "oppose proposed",
+        140
+      ],
+      [
+        "proposed rule",
+        124
+      ],
+      [
+        "small entities",
+        95
+      ],
+      [
+        "american workers",
+        94
+      ],
+      [
+        "international graduates",
+        92
+      ],
+      [
+        "withdraw proposed",
+        90
+      ],
+      [
+        "proposed additional",
+        88
+      ],
+      [
+        "skilled workers",
+        85
+      ],
+      [
+        "ability pay",
+        75
+      ],
+      [
+        "startups small",
+        74
+      ],
+      [
+        "respectfully urge",
+        71
+      ],
+      [
+        "cost recovery",
+        70
+      ],
+      [
+        "strongly oppose",
+        70
+      ],
+      [
+        "global talent",
+        69
+      ]
+    ],
+    "trigrams": [
+      [
+        "cap subject petitions",
+        249
+      ],
+      [
+        "fee cap subject",
+        182
+      ],
+      [
+        "additional fee cap",
+        99
+      ],
+      [
+        "urge dhs withdraw",
+        91
+      ],
+      [
+        "proposed additional fee",
+        88
+      ],
+      [
+        "dhs withdraw proposed",
+        79
+      ],
+      [
+        "oppose proposed additional",
+        65
+      ],
+      [
+        "respectfully urge dhs",
+        64
+      ],
+      [
+        "withdraw proposed fee",
+        56
+      ],
+      [
+        "startups small businesses",
+        54
+      ],
+      [
+        "strongly oppose proposed",
+        54
+      ],
+      [
+        "oppose proposed fee",
+        52
+      ],
+      [
+        "highly skilled workers",
+        51
+      ],
+      [
+        "respectfully oppose proposed",
+        49
+      ],
+      [
+        "proposed fee cap",
+        49
+      ],
+      [
+        "department homeland security",
+        43
+      ],
+      [
+        "small businesses startups",
+        41
+      ],
+      [
+        "cap subject petition",
+        41
+      ],
+      [
+        "dhs withdraw proposal",
+        41
+      ],
+      [
+        "respectfully request dhs",
+        38
+      ],
+      [
+        "outside united states",
+        37
+      ],
+      [
+        "cap subject petitioners",
+        37
+      ],
+      [
+        "thank considering comment",
+        32
+      ],
+      [
+        "dhs withdraw substantially",
+        31
+      ],
+      [
+        "adjudication naturalization services",
+        30
+      ]
+    ]
+  },
+  "support": {
+    "unigrams": [
+      [
+        "american",
+        2216
+      ],
+      [
+        "workers",
+        1485
+      ],
+      [
+        "fee",
+        1302
+      ],
+      [
+        "americans",
+        1245
+      ],
+      [
+        "visa",
+        995
+      ],
+      [
+        "program",
+        992
+      ],
+      [
+        "jobs",
+        871
+      ],
+      [
+        "labor",
+        810
+      ],
+      [
+        "companies",
+        809
+      ],
+      [
+        "foreign",
+        737
+      ],
+      [
+        "work",
+        616
+      ],
+      [
+        "job",
+        594
+      ],
+      [
+        "visas",
+        591
+      ],
+      [
+        "employers",
+        566
+      ],
+      [
+        "citizens",
+        563
+      ],
+      [
+        "people",
+        500
+      ],
+      [
+        "hire",
+        476
+      ],
+      [
+        "support",
+        469
+      ],
+      [
+        "hiring",
+        439
+      ],
+      [
+        "need",
+        438
+      ],
+      [
+        "country",
+        434
+      ],
+      [
+        "qualified",
+        365
+      ],
+      [
+        "years",
+        323
+      ],
+      [
+        "proposed",
+        317
+      ],
+      [
+        "cost",
+        316
+      ]
+    ],
+    "bigrams": [
+      [
+        "american workers",
+        594
+      ],
+      [
+        "american citizens",
+        222
+      ],
+      [
+        "foreign workers",
+        184
+      ],
+      [
+        "foreign labor",
+        174
+      ],
+      [
+        "proposed fee",
+        163
+      ],
+      [
+        "united states",
+        144
+      ],
+      [
+        "cap subject",
+        137
+      ],
+      [
+        "visa holders",
+        123
+      ],
+      [
+        "american jobs",
+        123
+      ],
+      [
+        "subject petitions",
+        110
+      ],
+      [
+        "qualified american",
+        102
+      ],
+      [
+        "support proposed",
+        96
+      ],
+      [
+        "work visas",
+        90
+      ],
+      [
+        "hire americans",
+        86
+      ],
+      [
+        "fee cap",
+        82
+      ],
+      [
+        "labor market",
+        82
+      ],
+      [
+        "american worker",
+        82
+      ],
+      [
+        "proposed rule",
+        76
+      ],
+      [
+        "visa program",
+        76
+      ],
+      [
+        "strongly support",
+        75
+      ],
+      [
+        "visa programs",
+        75
+      ],
+      [
+        "american companies",
+        74
+      ],
+      [
+        "jobs americans",
+        69
+      ],
+      [
+        "hire american",
+        69
+      ],
+      [
+        "cheap labor",
+        67
+      ]
+    ],
+    "trigrams": [
+      [
+        "cap subject petitions",
+        110
+      ],
+      [
+        "fee cap subject",
+        80
+      ],
+      [
+        "qualified american workers",
+        54
+      ],
+      [
+        "support proposed fee",
+        53
+      ],
+      [
+        "step right direction",
+        43
+      ],
+      [
+        "stronger audits better",
+        40
+      ],
+      [
+        "audits better enforcement",
+        40
+      ],
+      [
+        "real documentation applicants",
+        40
+      ],
+      [
+        "americans hiring workers",
+        39
+      ],
+      [
+        "department homeland security",
+        38
+      ],
+      [
+        "urge dhs finalize",
+        37
+      ],
+      [
+        "recruit americans hiring",
+        36
+      ],
+      [
+        "better enforcement real",
+        35
+      ],
+      [
+        "enforcement real documentation",
+        35
+      ],
+      [
+        "proposed fee cap",
+        32
+      ],
+      [
+        "employers seriously recruit",
+        32
+      ],
+      [
+        "documentation applicants accountability",
+        31
+      ],
+      [
+        "cheap foreign labor",
+        31
+      ],
+      [
+        "support department homeland",
+        30
+      ],
+      [
+        "seriously recruit americans",
+        29
+      ],
+      [
+        "protect american workers",
+        28
+      ],
+      [
+        "strongly support proposed",
+        26
+      ],
+      [
+        "fee certain petitions",
+        25
+      ],
+      [
+        "homeland security proposed",
+        24
+      ],
+      [
+        "dhs finalize rule",
+        23
+      ]
+    ]
+  },
+  "neutral/unclear": {
+    "unigrams": [
+      [
+        "fee",
+        609
+      ],
+      [
+        "workers",
+        326
+      ],
+      [
+        "employers",
+        254
+      ],
+      [
+        "american",
+        244
+      ],
+      [
+        "program",
+        228
+      ],
+      [
+        "dhs",
+        210
+      ],
+      [
+        "proposed",
+        209
+      ],
+      [
+        "immigration",
+        207
+      ],
+      [
+        "cap",
+        200
+      ],
+      [
+        "petitions",
+        197
+      ],
+      [
+        "rule",
+        178
+      ],
+      [
+        "labor",
+        178
+      ],
+      [
+        "costs",
+        165
+      ],
+      [
+        "cost",
+        165
+      ],
+      [
+        "subject",
+        146
+      ],
+      [
+        "department",
+        143
+      ],
+      [
+        "talent",
+        132
+      ],
+      [
+        "support",
+        120
+      ],
+      [
+        "fees",
+        110
+      ],
+      [
+        "companies",
+        110
+      ],
+      [
+        "employer",
+        110
+      ],
+      [
+        "domestic",
+        109
+      ],
+      [
+        "worker",
+        108
+      ],
+      [
+        "foreign",
+        107
+      ],
+      [
+        "states",
+        104
+      ]
+    ],
+    "bigrams": [
+      [
+        "cap subject",
+        131
+      ],
+      [
+        "proposed fee",
+        102
+      ],
+      [
+        "subject petitions",
+        90
+      ],
+      [
+        "american workers",
+        90
+      ],
+      [
+        "united states",
+        88
+      ],
+      [
+        "fee cap",
+        50
+      ],
+      [
+        "proposed rule",
+        47
+      ],
+      [
+        "advanced degree",
+        42
+      ],
+      [
+        "cost recovery",
+        38
+      ],
+      [
+        "degree exemption",
+        37
+      ],
+      [
+        "labor market",
+        36
+      ],
+      [
+        "final rule",
+        36
+      ],
+      [
+        "petitions including",
+        34
+      ],
+      [
+        "cap exempt",
+        30
+      ],
+      [
+        "additional fee",
+        28
+      ],
+      [
+        "proposed rulemaking",
+        28
+      ],
+      [
+        "docket uscis",
+        27
+      ],
+      [
+        "foreign labor",
+        26
+      ],
+      [
+        "notice proposed",
+        26
+      ],
+      [
+        "foreign workers",
+        26
+      ],
+      [
+        "homeland security",
+        25
+      ],
+      [
+        "lawful immigration",
+        24
+      ],
+      [
+        "long term",
+        24
+      ],
+      [
+        "government costs",
+        24
+      ],
+      [
+        "certain petitions",
+        23
+      ]
+    ],
+    "trigrams": [
+      [
+        "cap subject petitions",
+        90
+      ],
+      [
+        "fee cap subject",
+        49
+      ],
+      [
+        "advanced degree exemption",
+        37
+      ],
+      [
+        "subject petitions including",
+        32
+      ],
+      [
+        "notice proposed rulemaking",
+        26
+      ],
+      [
+        "dhs docket uscis",
+        22
+      ],
+      [
+        "additional fee cap",
+        22
+      ],
+      [
+        "department homeland security",
+        22
+      ],
+      [
+        "fee certain petitions",
+        21
+      ],
+      [
+        "applicable cap subject",
+        20
+      ],
+      [
+        "docket uscis rin",
+        19
+      ],
+      [
+        "uscis rin ad",
+        19
+      ],
+      [
+        "eligible advanced degree",
+        19
+      ],
+      [
+        "thank opportunity comment",
+        19
+      ],
+      [
+        "administering lawful immigration",
+        18
+      ],
+      [
+        "petitions including eligible",
+        16
+      ],
+      [
+        "including eligible advanced",
+        16
+      ],
+      [
+        "costs administering lawful",
+        16
+      ],
+      [
+        "including advanced degree",
+        15
+      ],
+      [
+        "homeland security notice",
+        13
+      ],
+      [
+        "security notice proposed",
+        13
+      ],
+      [
+        "ice cbp eoir",
+        13
+      ],
+      [
+        "department state department",
+        13
+      ],
+      [
+        "state department labor",
+        13
+      ],
+      [
+        "petitions including advanced",
+        13
+      ]
+    ]
+  }
+}
